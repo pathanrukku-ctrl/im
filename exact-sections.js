@@ -68,7 +68,7 @@ textNodes.forEach(node => { node.nodeValue = node.nodeValue.replace(removedInsur
 document.querySelectorAll('.reasons p').forEach(node => { if (node.textContent.includes('HDFC') || node.textContent.trim().startsWith(',')) node.textContent = 'We compare leading insurance providers to help you choose with confidence.'; });
 const adviceLink = document.querySelector('.nav-cta');
 if (adviceLink) {
-  adviceLink.href = 'https://wa.me/919705143454?text=Hi%20InsuranceMentors%2C%20I'm%20looking%20for%20free%20insurance%20guidance.%20Could%20you%20help%20me%20find%20a%20plan%20that%20suits%20my%20needs%3F';
+  adviceLink.href = 'https://wa.me/919705143454?text=Hi%20InsuranceMentors%2C%20I%E2%80%99m%20looking%20for%20insurance%20guidance.%20Could%20you%20help%20me%20find%20a%20plan%20that%20suits%20my%20needs%3F';
   adviceLink.target = '_blank';
   adviceLink.rel = 'noopener';
 }
